@@ -1,6 +1,6 @@
 # OctaneLab
 
-Calculateur de mix **E85 / essence** pour reservoir flex-fuel. Saisis la cible d'ethanol, la capacite du reservoir et le niveau actuel — l'app te dit combien de litres d'E85 et d'essence verser a la pompe pour atteindre exactement ton melange.
+Calculateur de mix **E85 / essence** pour reservoir flex-fuel. Saisis la cible d'ethanol, la capacite du reservoir et le niveau actuel : l'app te dit combien de litres d'E85 et d'essence verser a la pompe pour atteindre exactement ton melange.
 
 Mobile-first, dark theme, sans framework. Trois fichiers : `index.html`, `style.css`, `script.js`.
 
@@ -36,7 +36,7 @@ L'app suppose que le carburant deja dans le reservoir est du meme type que celui
 Le projet est statique : aucune dependance, aucun build.
 
 ### 1. Double-clic
-Ouvre `index.html` dans ton navigateur. C'est tout — `localStorage` fonctionne en `file://`.
+Ouvre `index.html` dans ton navigateur. C'est tout. `localStorage` fonctionne en `file://`.
 
 ### 2. Serveur Python (recommande pour tester sur mobile)
 ```bash
